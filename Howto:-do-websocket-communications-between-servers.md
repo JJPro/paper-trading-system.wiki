@@ -1,2 +1,2 @@
-[Make Our Server a Websocket client](https://stackoverflow.com/questions/27605460/websocket-communication-between-servers)
-[A Elixir socket client library, may need to implement our own if this doesn't work](https://github.com/Azolo/websockex)
+* [Make Our Server a Websocket client](https://stackoverflow.com/questions/27605460/websocket-communication-between-servers)
+* [A Elixir socket client library, may need to implement our own if this doesn't work](https://github.com/Azolo/websockex)
