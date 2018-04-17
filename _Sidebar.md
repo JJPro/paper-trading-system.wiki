@@ -1,0 +1,12 @@
+## Sidebar
+**Project Description**  
+[General Description](Home)
+
+**Game State Management:**
+  -
+
+**Useful Resources**
+- [howto: babel support for async await](Howto:-babel-support-for-async-await)
+- [howto: WebSocket communications between servers](Howto:-WebSocket-communications-between-servers)
+- [howto: pure WebSocket usage short tutorial](WebSocket-for-Beginners)
+- [A short video on Process, GenServer, Task, and Agent](Intro-to-OTP-in-Elixir)
