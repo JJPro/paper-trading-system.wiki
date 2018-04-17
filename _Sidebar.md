@@ -3,7 +3,7 @@
 [General Description](Home)
 
 **Game State Management:**
-  -
+  - [placeholder]()
 
 **Useful Resources**
 - [howto: babel support for async await](Howto:-babel-support-for-async-await)
