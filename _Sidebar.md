@@ -2,6 +2,11 @@
 **Project Description**  
 [General Description](Home)
 
+**UI Design Proposal:**
+  - [Home/Watchlist Page Sketch](Sketch-Home-Page)
+  - [Alerts Page Sketch](Sketch-Alerts-Page)
+  - [Adding Alerts UI](Sketch-Setting-Alerts)
+
 **Game State Management:**
   - [placeholder]()
 
