@@ -3,9 +3,9 @@
 [General Description](Home)
 
 **UI Design Proposal:**
-  - [Home/Watchlist Page Sketch](Sketch-Home-Page)
-  - [Alerts Page Sketch](Sketch-Alerts-Page)
-  - [Adding Alerts UI](Sketch-Setting-Alerts)
+  - [Home/Watchlist Page Sketch](home-page-sketch)
+  - [Alerts Page Sketch](alerts-page-sketch)
+  - [Adding Alerts UI](adding-alerts-ui-sketch)
 
 **Game State Management:**
   - [placeholder]()
