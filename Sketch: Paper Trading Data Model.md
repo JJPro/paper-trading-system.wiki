@@ -1,0 +1,1 @@
+![](PaperTrading Data Design.png)

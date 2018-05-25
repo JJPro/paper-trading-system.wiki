@@ -6,6 +6,9 @@
   - [Home/Watchlist Page Sketch](home-page-sketch)
   - [Alerts Page Sketch](alerts-page-sketch)
   - [Adding Alerts UI](adding-alerts-ui-sketch)
+  - Paper Trading:
+    - [Paper Trading Data Model Design]("Sketch: Paper Trading Data Model")
+    - [OrderManagerServer logic flowchart]("Sketch:-Order-Manager-Server-Logic_Flowchart")
 
 **Game State Management:**
   - [placeholder]()
