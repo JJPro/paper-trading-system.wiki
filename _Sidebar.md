@@ -8,7 +8,7 @@
   - [Adding Alerts UI](adding-alerts-ui-sketch)
   - Paper Trading:
     - [Paper Trading Data Model Design]("Sketch: Paper Trading Data Model")
-    - [OrderManagerServer logic flowchart]("Sketch:-Order-Manager-Server-Logic-Flowchart")
+    - [OrderManagerServer logic flowchart](Sketch:-Order-Manager-Server-Logic-Flowchart)
 
 **Game State Management:**
   - [placeholder]()
