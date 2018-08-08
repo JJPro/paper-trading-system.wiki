@@ -10,8 +10,8 @@
     - [Paper Trading Data Model Design](./Sketch:-Paper-Trading-Data-Model)
     - [OrderManagerServer logic flowchart](./Sketch:-Order-Manager-Server-Logic-Flowchart)
 
-**Game State Management:**
-  - [placeholder]()
+**Programming Guidelines:**
+  - [**howto**: animate input error](./Howto:-animate-input-error)
 
 **Useful Resources**
 - [**howto**: babel support for async await](./Howto:-babel-support-for-async-await)
