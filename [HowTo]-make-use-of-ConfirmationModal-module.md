@@ -1,2 +1,2 @@
-- To show the modal, assign the button, triggering the modal, an id of `#confirmationModal`.
-- To dismiss the modal, call `utils.dismissModal("#confirmationModal")` inside your `confirmationAction` props function after you are done with the business logic. 
+- To show the modal, assign the button, which triggers the modal, `data-toggle="modal" data-target="#confirmationModal"`; 
+- To dismiss the modal, call `utils.dismissModal("#confirmationModal")` inside your `confirmationAction` props function after you are done with the business logic.
