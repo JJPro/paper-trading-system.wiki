@@ -11,10 +11,11 @@
     - [OrderManagerServer logic flowchart](./Sketch:-Order-Manager-Server-Logic-Flowchart)
 
 **Programming Guidelines:**
-  - [**howto**: animate input error](./Howto:-animate-input-error)
+  - [**\[HowTo\]**: animate input error](./Howto:-animate-input-error)
+  - [**\[HowTo\]**: make use of ConfirmationModal module](./[HowTo]-make-use-of-ConfirmationModal-module)
 
 **Useful Resources**
-- [**howto**: babel support for async await](./Howto:-babel-support-for-async-await)
-- [**howto**: WebSocket communications between servers](./Howto:-WebSocket-communications-between-servers)
-- [**howto**: pure WebSocket usage short tutorial](WebSocket-for-Beginners)
+- [**\[HowTo\]**: babel support for async await](./Howto:-babel-support-for-async-await)
+- [**\[HowTo\]**: WebSocket communications between servers](./Howto:-WebSocket-communications-between-servers)
+- [**\[HowTo\]**: pure WebSocket usage short tutorial](WebSocket-for-Beginners)
 - [A short video on Process, GenServer, Task, and Agent](Intro-to-OTP-in-Elixir)
